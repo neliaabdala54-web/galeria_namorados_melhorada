@@ -4,12 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- EDITAR: título da aba do navegador -->
-<title>Néli &amp; Abdul — a nossa página</title>
+<title>Parabéns</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script src="https://www.youtube.com/iframe_api" async></script>
 </head>
 <body>
 
@@ -29,27 +28,27 @@
       <svg viewBox="0 0 24 24"><path class="audio-play-icon" d="M8 5v14l11-7z"/><path class="audio-pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
     </button>
   </div>
-  <p class="audio-message" id="audioMessage" aria-live="polite" hidden><span id="audioMessageText"></span> <a class="audio-youtube-link" id="audioYoutubeLink" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" hidden>ouve no YouTube</a></p>
+  <p class="audio-message" id="audioMessage" aria-live="polite" hidden><span id="audioMessageText"></span></p>
+  <audio id="backgroundAudio" preload="auto"></audio>
 </aside>
 
 <!-- ===================== CAPA ===================== -->
 <section class="hero">
-  <div class="hearts-field" id="heartsField"></div>
+  <div class="sparkles-field" id="sparklesField" aria-hidden="true"></div>
   <div class="hero-inner">
     <!-- EDITAR: frase pequena acima dos nomes -->
-    <div class="hero-eyebrow">a nossa história, num só lugar</div>
     <!-- Fotografia do casal escolhida da pasta fotos. -->
     <div class="hero-couple-photo" aria-label="Fotografia do casal">
-      <img src="fotos/primeira.jpeg" alt="Fotografia do casal" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()">
+      <img src="fotos/primeira%20(2).jpeg" alt="Fotografia do casal" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()">
       <svg class="photo-fallback-heart" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29 2.6 16.4C-2 12 .3 3.6 7.3 2.3c3.4-.6 6.8.9 8.7 3.8 1.9-2.9 5.3-4.4 8.7-3.8 7 1.3 9.3 9.7 4.7 14.1L16 29z"/></svg>
     </div>
     <!-- EDITAR: nomes do casal -->
-    <h1>Néli <span class="amp">&amp;</span> Abdul</h1>
+    <h1>Parabéns Guambe</h1>
     <!-- EDITAR: frase de boas-vindas -->
-    <p class="hero-sub">Uma página feita só para nós dois — para reler sempre que quisermos lembrar como tudo começou.</p>
-    <div class="counter" aria-label="Tempo juntos">
+    <p class="hero-sub">A tua jornada começou em 21 de dezembro de 2003 e continua até hoje. Estás a ficar cada vez mais velho, kkkk!</p>
+    <div class="counter" aria-label="Idade">
       <div><div class="n" id="yearsCount">—</div><div class="l">anos</div></div>
-      <div><div class="n" id="daysCount" data-inicio="2026-10-08">—</div><div class="l">dias</div></div>
+      <div><div class="n" id="daysCount" data-inicio="2003-12-21">—</div><div class="l">dias</div></div>
       <div><div class="n" id="hoursCount">—</div><div class="l">horas</div></div>
       <div><div class="n" id="minutesCount">—</div><div class="l">min</div></div>
       <div><div class="n" id="secondsCount">—</div><div class="l">seg</div></div>
@@ -61,86 +60,54 @@
   <div class="scroll-cue"><span>desliza</span><span class="line"></span></div>
 </section>
 
-<!-- ===================== A HISTÓRIA ===================== -->
-<section class="story wrap">
-  <div class="kicker">a nossa história</div>
-  <h2 class="section-title">Como tudo começou</h2>
-  <hr class="rule">
-  <!-- EDITAR: texto da história do casal (pode ter vários parágrafos) -->
-  <p>Era um dia qualquer em chonguene quando nos conheçemos  pela primeira vez, sem saber que aquele encontro no instagram ia mudar tudo. Uma conversa que devia durar cinco minutos durou a noite inteira.</p>
-  <blockquote>"Lembro-me de pensar: quero conhecer melhor esta pessoa."</blockquote>
-  <p>Desde então, cada data, cada viagem pequena, cada tarde comum tornou-se parte de uma história que continuamos a escrever.</p>
-</section>
-
-<!-- ===================== DATAS ESPECIAIS ===================== -->
-<section class="datas wrap">
-  <div class="kicker">não esquecer</div>
-  <h2 class="section-title">Datas especiais</h2>
-  <hr class="rule">
-  <!-- EDITAR: cada bloco é uma data. Copia/cola o bloco para adicionar mais. -->
-  <div class="data-item">
-    <div class="data-dia">12 mar</div>
-    <div class="data-body"><h3>Futuro primeiro encontro</h3><p>Um café que deverá durar uma hora.</p></div>
-  </div>
-  <div class="data-item">
-    <div class="data-dia">28 jun</div>
-    <div class="data-body"><h3>O primeiro "eu gosto de ti"</h3><p>Dito baixinho, à porta de casa.</p></div>
-  </div>
-  <div class="data-item">
-    <div class="data-dia">14 fev</div>
-    <div class="data-body"><h3>Dia dos namorados</h3><p>A nossa data para celebrar todos os anos.</p></div>
+<!-- ===================== BOLO DE ANIVERSARIO ===================== -->
+<section class="birthday-section" id="birthdaySection" aria-label="Bolo de aniversário">
+  <div class="birthday-card wrap" id="birthdayCard">
+    <div class="birthday-art">
+      <img src="fotos/bolo-futebol.svg" alt="Bolo de aniversário decorado como bola de futebol, com o número 23 e três velas" loading="lazy" decoding="async">
+      <span class="birthday-flame birthday-flame-one" aria-hidden="true"></span>
+      <span class="birthday-flame birthday-flame-two" aria-hidden="true"></span>
+      <span class="birthday-flame birthday-flame-three" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-one" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-two" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-three" aria-hidden="true"></span>
+    </div>
+    <div class="birthday-content">
+      <div class="birthday-stage" id="blowStage" aria-live="polite">
+        <h2>Sopre as velas</h2>
+        <p>Feche os olhos, faça um pedido e toque para apagar as velas.</p>
+        <button class="birthday-action" id="blowCandles" type="button">Soprar as velas</button>
+      </div>
+      <div class="birthday-stage birthday-wish-stage" id="wishStage" aria-live="polite" hidden>
+        <h2>Faça um desejo</h2>
+        <p>As velas já se apagaram. Agora pense em algo especial.</p>
+        <button class="birthday-action" id="makeWish" type="button">Fazer um desejo</button>
+        <p class="birthday-confirmation" id="wishConfirmation" tabindex="-1" hidden>Desejo feito! Que ele se realize.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ===================== GALERIA (10 fotos) ===================== -->
-<section class="gallery wrap">
-  <div class="kicker">momentos</div>
-  <h2 class="section-title">As nossas fotos</h2>
-  <hr class="rule">
-  <div class="collage" id="photoCollage">
-    <!-- As fotos são carregadas da pasta fotos por ordem. Se uma imagem não existir, mostra um coração no lugar. -->
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto1.jpeg" alt="foto 1" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeiro encontro</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto2.jpeg" alt="foto 2" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Pôr do sol</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto3.jpeg" alt="foto 3" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Aniversário</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto4.jpeg" alt="foto 4" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeira viagem</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto5.jpeg" alt="foto 5" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeiro filme</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto6.jpeg" alt="foto 6" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeira festa</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto7.jpeg" alt="foto 7" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeiro dia</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto8.jpeg" alt="foto 8" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeira noite</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto9.jpeg" alt="foto 9" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeiro café</figcaption>
-    </figure>
-    <figure class="polaroid">
-      <div class="frame"><img src="fotos/foto10.jpeg" alt="foto 10" loading="lazy" decoding="async" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()"></div>
-      <figcaption>Primeira saída</figcaption>
-    </figure>
+<!-- ===================== FOTOS ===================== -->
+<section class="photo-carousel" aria-label="Fotos">
+  <div class="photo-carousel-inner wrap">
+    <div class="photo-carousel-viewport" id="photoCarouselViewport" tabindex="0" aria-label="Carrossel de fotos">
+      <div class="photo-carousel-track">
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 1 de 3"><img src="fotos/foto1.jpeg" alt="Foto 1" loading="lazy" decoding="async"></figure>
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 2 de 3"><img src="fotos/foto2.jpeg" alt="Foto 2" loading="lazy" decoding="async"></figure>
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 3 de 3"><img src="fotos/foto3.jpeg" alt="Foto 3" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+    <div class="photo-carousel-controls">
+      <button class="photo-carousel-button" id="photoPrevious" type="button" aria-label="Foto anterior" title="Foto anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <span class="photo-carousel-count" id="photoCarouselCount" aria-live="polite">1 / 3</span>
+      <button class="photo-carousel-button" id="photoNext" type="button" aria-label="Próxima foto" title="Próxima foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
   </div>
-  <button class="gallery-toggle" id="galleryToggle" type="button" aria-expanded="false" aria-controls="photoCollage">Ver mais fotos</button>
 </section>
 
 <!-- ===================== A CARTA ===================== -->
@@ -156,54 +123,24 @@
   <div class="envelope-hint">toca para abrir</div>
   <div class="letter-reveal" id="letterBox">
     <!-- EDITAR: texto da carta e assinatura -->
-    <p>Há coisas que só faram sentido depois de te conhecer — não vejo a hora de pegar meu celular e te mandar uma mensagem, os planos pequenos a ganharem importância. Obrigado por escolheres isto, todos os dias, comigo.</p>
-    <p class="sign">para sempre, N.</p>
+    <p>Feliz aniversário, meu pupilo! Que Deus te abençoe para sempre. Quero que você sorria todos os dias como está sorrindo agora, lendo esse mini parabéns. Continue sendo esse moço alto, bonito, machista e inteligente. Não sou boa com essas coisas, mas feliz aniversário a você e ao seu irmão. Parabéns para sempre! Te amo.</p>
+    <p class="sign">da sua mestra</p>
   </div>
 </section>
 
-<!-- ===================== PLAYLIST ===================== -->
-<section class="playlist wrap">
-  <div class="kicker">a nossa trilha</div>
-  <h2 class="section-title">Playlist</h2>
-  <hr class="rule">
-  <!-- Adiciona as músicas escolhidas à playlist. -->
-  <article class="track" data-youtube-id="1JltlSJH5bY" data-track-title="Me &amp; U" data-track-artist="Tems">
-    <div class="track-row"><div class="track-art"><img src="https://img.youtube.com/vi/1JltlSJH5bY/hqdefault.jpg" alt="Capa de Me &amp; U" onerror="this.hidden=true"><span class="track-art-disc" aria-hidden="true"></span></div><div class="track-info"><div class="t">Me &amp; U</div><div class="a">Tems</div></div><button class="track-play" type="button" aria-label="Reproduzir Me &amp; U" aria-expanded="false"><svg viewBox="0 0 24 24"><path class="play-icon" d="M8 5v14l11-7z"/><path class="pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button></div>
-    <div class="track-video" hidden></div>
-  </article>
-  <article class="track" data-youtube-id="3-uPAP30NuU" data-track-title="A Nossa Vez" data-track-artist="Calema">
-    <div class="track-row"><div class="track-art"><img src="https://img.youtube.com/vi/3-uPAP30NuU/hqdefault.jpg" alt="Capa de A Nossa Vez" onerror="this.hidden=true"><span class="track-art-disc" aria-hidden="true"></span></div><div class="track-info"><div class="t">A Nossa Vez</div><div class="a">Calema</div></div><button class="track-play" type="button" aria-label="Reproduzir A Nossa Vez" aria-expanded="false"><svg viewBox="0 0 24 24"><path class="play-icon" d="M8 5v14l11-7z"/><path class="pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button></div>
-    <div class="track-video" hidden></div>
-  </article>
-  <article class="track" data-youtube-id="HpphFd_mzXE" data-track-title="Photograph" data-track-artist="Ed Sheeran">
-    <div class="track-row"><div class="track-art"><img src="https://img.youtube.com/vi/HpphFd_mzXE/hqdefault.jpg" alt="Capa de Photograph" onerror="this.hidden=true"><span class="track-art-disc" aria-hidden="true"></span></div><div class="track-info"><div class="t">Photograph</div><div class="a">Ed Sheeran</div></div><button class="track-play" type="button" aria-label="Reproduzir Photograph" aria-expanded="false"><svg viewBox="0 0 24 24"><path class="play-icon" d="M8 5v14l11-7z"/><path class="pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button></div>
-    <div class="track-video" hidden></div>
-  </article>
-  <article class="track" data-youtube-id="NZGHXy1IAHM" data-track-title="A Thousand Years" data-track-artist="Christina Perri">
-    <div class="track-row"><div class="track-art"><img src="https://img.youtube.com/vi/NZGHXy1IAHM/hqdefault.jpg" alt="Capa de A Thousand Years" onerror="this.hidden=true"><span class="track-art-disc" aria-hidden="true"></span></div><div class="track-info"><div class="t">A Thousand Years</div><div class="a">Christina Perri</div></div><button class="track-play" type="button" aria-label="Reproduzir A Thousand Years" aria-expanded="false"><svg viewBox="0 0 24 24"><path class="play-icon" d="M8 5v14l11-7z"/><path class="pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button></div>
-    <div class="track-video" hidden></div>
-  </article>
-</section>
-
-<!-- ===================== QR / CONTACTO ===================== -->
-<section class="cta wrap">
-  <div class="kicker">feito com amor</div>
-  <h2 class="section-title">Guardem este momento</h2>
-  <p>Voltem sempre que quiserem reviver esta história.</p>
-  <!-- EDITAR: coloca o ficheiro do QR Code em qrcode.png (opcional) -->
-  <div class="qr-box"><img src="qrcode.png" alt="QR Code" onerror="this.parentElement.style.display='none'"></div>
-  <div class="foot-note">feito com carinho, para quem ama</div>
-
-  <footer class="site-footer" aria-label="Redes sociais">
-    <div class="social-links">
-      <a class="social-link" href="https://wa.me/258870880696" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.36 2.13 11.72c0 1.82.49 3.58 1.4 5.13L2 22l5.35-1.38A9.7 9.7 0 0 0 12.04 21C17.5 21 21.95 16.64 21.95 11.28 21.95 6.36 17.6 2 12.04 2Zm0 1.8c4.57 0 8.28 3.58 8.28 7.48s-3.71 7.48-8.28 7.48a8.9 8.9 0 0 1-4.5-1.22L5.4 18.2l1.02-3.66A7.8 7.8 0 0 1 4.5 11.72C4.5 7.82 8.21 4.8 12.04 4.8Zm-2.7 3.2c-.16 0-.37.02-.57.26-.18.2-.72.7-.72 1.7s.73 1.74.83 1.87c.1.13 1.4 2.18 3.4 3.05 1.67.74 2.06.6 2.43.56.4-.04 1.3-.53 1.48-1.04.18-.52.18-.96.13-1.05-.06-.09-.2-.14-.42-.25-.22-.11-1.3-.64-1.5-.71-.2-.08-.34-.13-.49.13-.15.25-.58.7-.7.84-.13.15-.26.16-.43.06-.18-.1-.75-.27-1.43-.89-.53-.47-.9-.99-.99-1.15-.1-.17-.01-.27.1-.38.12-.12.23-.27.35-.4.12-.13.16-.23.24-.39.08-.15.04-.29-.02-.4-.06-.11-.49-1.13-.69-1.54-.18-.38-.37-.32-.49-.32h-.42c-.15 0-.39.05-.59.29-.2.24-.77.75-.77 1.83s.79 2.12.9 2.27c.11.15 1.55 2.38 3.78 3.35 2.23.98 2.23.66 2.63.62.4-.04 1.3-.53 1.49-1.04.18-.5.18-.93.13-1.02-.05-.09-.19-.14-.4-.25-.2-.11-1.2-.58-1.39-.66-.18-.08-.31-.12-.45.12-.14.23-.53.66-.65.79-.12.13-.25.15-.42.05-.18-.1-.76-.28-1.44-.9-.53-.47-.9-1.05-.99-1.22-.1-.17-.01-.26.09-.38.1-.1.23-.27.35-.4.11-.13.15-.22.23-.38.08-.16.04-.29-.02-.4-.07-.11-.5-1.18-.7-1.61-.18-.39-.36-.33-.49-.33Z"/></svg>
-      </a>
-      <a class="social-link" href="https://www.instagram.com/ailen34586/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.2A4.8 4.8 0 1 1 7.2 12 4.8 4.8 0 0 1 12 7.2Zm0 2A2.8 2.8 0 1 0 14.8 12 2.8 2.8 0 0 0 12 9.2Zm5.25-3.45a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>
-      </a>
-    </div>
-  </footer>
+<!-- ===================== PRESENTE ===================== -->
+<section class="gift-section wrap" aria-label="Presente de aniversário">
+  <h2 class="section-title">Presente</h2>
+  <button class="gift-box" id="giftBox" type="button" aria-label="Abrir presente" aria-expanded="false" aria-controls="giftReveal">
+    <span class="gift-box-body" aria-hidden="true"><span class="gift-ribbon gift-ribbon-body"></span></span>
+    <span class="gift-box-lid" aria-hidden="true"><span class="gift-ribbon gift-ribbon-lid"></span></span>
+    <span class="gift-bow" aria-hidden="true"></span>
+  </button>
+  <p class="gift-hint" id="giftHint">Toque para abrir</p>
+  <div class="gift-reveal" id="giftReveal" hidden>
+    <img src="fotos/presente.jpeg" alt="Ford Raptor branca, o estilo de carro para comprar" loading="lazy" decoding="async">
+    <p class="gift-message">Raptor</p>
+  </div>
 </section>
 
 <script src="script.js"></script>
