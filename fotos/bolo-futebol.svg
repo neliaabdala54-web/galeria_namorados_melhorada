@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="cakeTitle cakeDescription">
+  <title id="cakeTitle">Bolo de aniversário com tema de futebol</title>
+  <desc id="cakeDescription">Bolo branco decorado como uma bola de futebol, com o número 23 e três velas.</desc>
+  <defs>
+    <linearGradient id="cakeSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dce4e8"/>
+      <stop offset=".18" stop-color="#fff"/>
+      <stop offset=".78" stop-color="#f7f9fa"/>
+      <stop offset="1" stop-color="#cbd4da"/>
+    </linearGradient>
+    <linearGradient id="silverPlate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#aeb8bf"/>
+    </linearGradient>
+    <radialGradient id="cakeTop" cx="45%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#dfe5e9"/>
+    </radialGradient>
+    <clipPath id="footballDome">
+      <path d="M150 239C150 151 217 82 300 82s150 69 150 157c0 12-67 24-150 24s-150-12-150-24Z"/>
+    </clipPath>
+    <filter id="cakeShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#cakeShadow)">
+    <ellipse cx="300" cy="376" rx="214" ry="25" fill="url(#silverPlate)" stroke="#7e8990" stroke-width="3"/>
+    <path d="M150 238c0 15 67 27 150 27s150-12 150-27v91c0 21-67 38-150 38s-150-17-150-38Z" fill="url(#cakeSide)" stroke="#b3bec5" stroke-width="2"/>
+    <ellipse cx="300" cy="329" rx="150" ry="37" fill="#f7f9fa" stroke="#c2ccd2" stroke-width="2"/>
+    <path d="M150 239C150 151 217 82 300 82s150 69 150 157c0 12-67 24-150 24s-150-12-150-24Z" fill="url(#cakeTop)" stroke="#8d989e" stroke-width="4"/>
+    <g clip-path="url(#footballDome)" fill="#202428" stroke="#737e85" stroke-width="3" stroke-linejoin="round">
+      <path d="m300 143 31 22-12 36h-38l-12-36Z"/>
+      <path d="m225 105 37-18 25 25-12 33-37 4-24-25Z"/>
+      <path d="m375 105-37-18-25 25 12 33 37 4 24-25Z"/>
+      <path d="m174 174 31-23 32 14 2 36-32 19-33-15Z"/>
+      <path d="m426 174-31-23-32 14-2 36 32 19 33-15Z"/>
+      <path d="m226 236 15-35 36-1 19 30-19 31-39-3Z"/>
+      <path d="m374 236-15-35-36-1-19 30 19 31 39-3Z"/>
+    </g>
+    <path d="M164 293c36 18 236 18 272 0" fill="none" stroke="#aeb8bf" stroke-width="5"/>
+    <path d="M164 300c40 18 232 18 272 0" fill="none" stroke="#fff" stroke-width="3"/>
+    <text x="300" y="332" text-anchor="middle" fill="#303a40" font-family="Georgia,serif" font-size="31" font-weight="700">23</text>
+    <text x="300" y="351" text-anchor="middle" fill="#697780" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">FELIZ ANIVERSARIO</text>
+  </g>
+
+  <g stroke="#6e7c84" stroke-width="2">
+    <rect x="258" y="47" width="12" height="48" rx="5" fill="#edf1f3"/>
+    <rect x="294" y="43" width="12" height="52" rx="5" fill="#d5dde2"/>
+    <rect x="330" y="47" width="12" height="48" rx="5" fill="#edf1f3"/>
+  </g>
+  <g stroke="#fff" stroke-width="2" opacity=".8">
+    <path d="M262 56v30M298 52v34M334 56v30"/>
+  </g>
+</svg>

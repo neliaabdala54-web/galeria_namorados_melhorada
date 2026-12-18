@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- EDITAR: título da aba do navegador -->
+<title>Parabéns</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== PLAYER DE MÚSICA ===================== -->
+<div class="youtube-hidden-player" id="youtubePlayer" aria-hidden="true"></div>
+<aside class="audio-dock" id="audioDock" aria-label="Player de música">
+  <div class="audio-dock-head">
+    <div class="audio-cover" id="audioCover">
+      <img id="audioCoverImage" alt="Capa da música" hidden>
+      <span class="audio-cover-disc" aria-hidden="true"></span>
+    </div>
+    <div class="audio-track-info">
+      <div class="audio-now-playing" id="audioNowPlaying">Escolhe uma música</div>
+      <div class="audio-artist" id="audioArtist">A tua playlist</div>
+    </div>
+    <button class="audio-play" id="audioPlay" type="button" aria-label="Tocar música" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path class="audio-play-icon" d="M8 5v14l11-7z"/><path class="audio-pause-icon" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+    </button>
+  </div>
+  <p class="audio-message" id="audioMessage" aria-live="polite" hidden><span id="audioMessageText"></span></p>
+  <audio id="backgroundAudio" preload="auto"></audio>
+</aside>
+
+<!-- ===================== CAPA ===================== -->
+<section class="hero">
+  <div class="sparkles-field" id="sparklesField" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <!-- EDITAR: frase pequena acima dos nomes -->
+    <!-- Fotografia do casal escolhida da pasta fotos. -->
+    <div class="hero-couple-photo" aria-label="Fotografia do casal">
+      <img src="fotos/primeira%20(2).jpeg" alt="Fotografia do casal" onerror="this.onerror=null; this.parentElement.classList.add('missing'); this.remove()">
+      <svg class="photo-fallback-heart" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29 2.6 16.4C-2 12 .3 3.6 7.3 2.3c3.4-.6 6.8.9 8.7 3.8 1.9-2.9 5.3-4.4 8.7-3.8 7 1.3 9.3 9.7 4.7 14.1L16 29z"/></svg>
+    </div>
+    <!-- EDITAR: nomes do casal -->
+    <h1>Parabéns Guambe</h1>
+    <!-- EDITAR: frase de boas-vindas -->
+    <p class="hero-sub">A tua jornada começou em 21 de dezembro de 2003 e continua até hoje. Estás a ficar cada vez mais velho, kkkk!</p>
+    <div class="counter" aria-label="Idade">
+      <div><div class="n" id="yearsCount">—</div><div class="l">anos</div></div>
+      <div><div class="n" id="daysCount" data-inicio="2003-12-21">—</div><div class="l">dias</div></div>
+      <div><div class="n" id="hoursCount">—</div><div class="l">horas</div></div>
+      <div><div class="n" id="minutesCount">—</div><div class="l">min</div></div>
+      <div><div class="n" id="secondsCount">—</div><div class="l">seg</div></div>
+    </div>
+    <div class="heart-mark">
+      <svg viewBox="0 0 32 29"><path d="M16 29 2.6 16.4C-2 12 .3 3.6 7.3 2.3c3.4-.6 6.8.9 8.7 3.8 1.9-2.9 5.3-4.4 8.7-3.8 7 1.3 9.3 9.7 4.7 14.1L16 29z"/></svg>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>desliza</span><span class="line"></span></div>
+</section>
+
+<!-- ===================== BOLO DE ANIVERSARIO ===================== -->
+<section class="birthday-section" id="birthdaySection" aria-label="Bolo de aniversário">
+  <div class="birthday-card wrap" id="birthdayCard">
+    <div class="birthday-art">
+      <img src="fotos/bolo-futebol.svg" alt="Bolo de aniversário decorado como bola de futebol, com o número 23 e três velas" loading="lazy" decoding="async">
+      <span class="birthday-flame birthday-flame-one" aria-hidden="true"></span>
+      <span class="birthday-flame birthday-flame-two" aria-hidden="true"></span>
+      <span class="birthday-flame birthday-flame-three" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-one" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-two" aria-hidden="true"></span>
+      <span class="birthday-smoke birthday-smoke-three" aria-hidden="true"></span>
+    </div>
+    <div class="birthday-content">
+      <div class="birthday-stage" id="blowStage" aria-live="polite">
+        <h2>Sopre as velas</h2>
+        <p>Feche os olhos, faça um pedido e toque para apagar as velas.</p>
+        <button class="birthday-action" id="blowCandles" type="button">Soprar as velas</button>
+      </div>
+      <div class="birthday-stage birthday-wish-stage" id="wishStage" aria-live="polite" hidden>
+        <h2>Faça um desejo</h2>
+        <p>As velas já se apagaram. Agora pense em algo especial.</p>
+        <button class="birthday-action" id="makeWish" type="button">Fazer um desejo</button>
+        <p class="birthday-confirmation" id="wishConfirmation" tabindex="-1" hidden>Desejo feito! Que ele se realize.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOTOS ===================== -->
+<section class="photo-carousel" aria-label="Fotos">
+  <div class="photo-carousel-inner wrap">
+    <div class="photo-carousel-viewport" id="photoCarouselViewport" tabindex="0" aria-label="Carrossel de fotos">
+      <div class="photo-carousel-track">
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 1 de 3"><img src="fotos/foto1.jpeg" alt="Foto 1" loading="lazy" decoding="async"></figure>
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 2 de 3"><img src="fotos/foto2.jpeg" alt="Foto 2" loading="lazy" decoding="async"></figure>
+        <figure class="photo-carousel-slide" role="group" aria-roledescription="slide" aria-label="Foto 3 de 3"><img src="fotos/foto3.jpeg" alt="Foto 3" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+    <div class="photo-carousel-controls">
+      <button class="photo-carousel-button" id="photoPrevious" type="button" aria-label="Foto anterior" title="Foto anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <span class="photo-carousel-count" id="photoCarouselCount" aria-live="polite">1 / 3</span>
+      <button class="photo-carousel-button" id="photoNext" type="button" aria-label="Próxima foto" title="Próxima foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== A CARTA ===================== -->
+<section class="letter-section wrap">
+  <div class="kicker">para ti</div>
+  <h2 class="section-title">Uma carta</h2>
+  <p class="lead">Escrita com calma, guardada para o momento certo. Toca no envelope para abrir.</p>
+  <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterBox">
+    <span class="seal">
+      <svg viewBox="0 0 32 29"><path d="M16 29 2.6 16.4C-2 12 .3 3.6 7.3 2.3c3.4-.6 6.8.9 8.7 3.8 1.9-2.9 5.3-4.4 8.7-3.8 7 1.3 9.3 9.7 4.7 14.1L16 29z"/></svg>
+    </span>
+  </button>
+  <div class="envelope-hint">toca para abrir</div>
+  <div class="letter-reveal" id="letterBox">
+    <!-- EDITAR: texto da carta e assinatura -->
+    <p>Feliz aniversário, meu pupilo! Que Deus te abençoe para sempre. Quero que você sorria todos os dias como está sorrindo agora, lendo esse mini parabéns. Continue sendo esse moço alto, bonito, machista e inteligente. Não sou boa com essas coisas, mas feliz aniversário a você e ao seu irmão. Parabéns para sempre! Te amo.</p>
+    <p class="sign">da sua mestra</p>
+  </div>
+</section>
+
+<!-- ===================== PRESENTE ===================== -->
+<section class="gift-section wrap" aria-label="Presente de aniversário">
+  <h2 class="section-title">Presente</h2>
+  <button class="gift-box" id="giftBox" type="button" aria-label="Abrir presente" aria-expanded="false" aria-controls="giftReveal">
+    <span class="gift-box-body" aria-hidden="true"><span class="gift-ribbon gift-ribbon-body"></span></span>
+    <span class="gift-box-lid" aria-hidden="true"><span class="gift-ribbon gift-ribbon-lid"></span></span>
+    <span class="gift-bow" aria-hidden="true"></span>
+  </button>
+  <p class="gift-hint" id="giftHint">Toque para abrir</p>
+  <div class="gift-reveal" id="giftReveal" hidden>
+    <img src="fotos/presente.jpeg" alt="Ford Raptor branca, o estilo de carro para comprar" loading="lazy" decoding="async">
+    <p class="gift-message">Raptor</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
